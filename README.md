@@ -14,7 +14,7 @@ Quatro sistemas que projetei e coloquei em operação numa empresa de engenharia
 | [**FlowCraft**](02-flowcraft-rpa-portais/) | RPA de emissão de registros técnicos em portais governamentais | Sem LLM; humano no loop para anti-bot | Acionado pelo FlowProcess via API + callback | Runner, verificação humana remota, coordenadas · **13 testes** |
 | [**ZipZop**](04-zipzop-whatsapp/) | WhatsApp oficial com consentimento (LGPD) e freio de qualidade | Por regra (opt-out nunca depende de LLM) | Construído e testado; aguarda go-live | Eventos, política de envio, guardião, schema SQL · **14 testes** |
 
-**Impacto no negócio** (estimativas internas, não verificáveis externamente): planta elétrica de ~25 min para ~1 min e ~80 h/mês por funcionário liberadas (FlowSolar); análise documental de 5 clientes de ~30 min para ~2 min e erros que chegavam à engenharia de ~20% para 0% (FlowProcess); emissão de ART/TRT de 1–4 h/dia para ~5 min (FlowCraft). Detalhes em [PORTFOLIO.md](PORTFOLIO.md).
+**Impacto no negócio** (estimativas internas, não verificáveis externamente): planta elétrica de ~25 min para ~1 min e ~16 h/mês a menos em processos manuais (FlowSolar); análise documental de 5 clientes de ~30 min para ~2 min e erros que chegavam à engenharia de ~20% para 0% (FlowProcess); emissão de ART/TRT de 1–4 h/dia para ~5 min (FlowCraft). Detalhes em [PORTFOLIO.md](PORTFOLIO.md).
 
 **CI** ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)) roda a cada push:
 - os 79 testes (JS e Python);

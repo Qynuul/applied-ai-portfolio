@@ -22,7 +22,7 @@ Engenheiro de IA aplicada. Levo LLMs para processos operacionais reais: leitura 
 
 | Sistema | Antes → depois |
 |---|---|
-| FlowSolar | ~25 min → ~1 min por planta · ~80 h/mês por funcionário liberadas · erros de dimensionamento e de datasheet eliminados |
+| FlowSolar | ~25 min → ~1 min por planta · ~16 h/mês a menos em processos manuais · erros de dimensionamento e de datasheet eliminados |
 | FlowProcess | 5 clientes em ~30 min → ~2 min · projetos com erro chegando à engenharia ~20% → 0% · erros de digitação −100% |
 | FlowCraft | 1–4 h/dia → ~5 min/dia na emissão de ART/TRT · de automação local frágil para serviço autônomo na VPS |
 
