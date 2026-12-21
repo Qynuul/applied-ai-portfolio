@@ -14,7 +14,7 @@ Engenheiro de IA aplicada. Levo LLMs para processos operacionais reais: leitura 
 | [**FlowSolar**](03-flowsolar-planta-fv/) | Projetista levava ~25 min por planta elétrica (estimativa da equipe), com risco de cálculo e de transcrição | Pipeline completo:<br>• parse da tarefa;<br>• leitura de datasheets por LLM, com validação física e cache;<br>• dimensionamento elétrico determinístico (strings, proteções, NBR 5410);<br>• revisão técnica por LLM;<br>• preenchimento do template DXF com geometria verificada | **53–69 s por planta** (n=8, produção) · ≈ US$ 0,045 de IA por planta · cálculo em 90 ms |
 | [**FlowProcess**](01-flowprocess-agente-documental/) | Conferência manual de dossiês (identidade, conta, TRT, datasheets) para homologação | Claude extrai cada documento para JSON por esquema → motor de regras valida, cruza fontes, preenche, corrige e roteia → relatório no Slack | 20–26 s e ≈ US$ 0,05 por tarefa · teto de 520 tarefas/dia · eval harness com gate |
 | [**FlowCraft**](02-flowcraft-rpa-portais/) | Emissão manual de registros técnicos em portais governamentais | FastAPI + Playwright com runner em thread única, fila, callback, dry-run, autoteste e verificação humana remota para anti-bot | Emissão → boleto → arquivamento automatizados; acionado pelo FlowProcess |
-| [**ZipZop**](04-zipzop-whatsapp/) | Atendimento em celulares pessoais, sem consentimento registrado | Webhook da Meta, aceite com prova (LGPD), envio só com opt-in, guardião que pausa envios se a qualidade do número cai | Construído e testado; aguardando go-live |
+| [**FlowWhats**](04-flowwhats-whatsapp/) | Atendimento em celulares pessoais, sem consentimento registrado | Webhook da Meta, aceite com prova (LGPD), envio só com opt-in, guardião que pausa envios se a qualidade do número cai | Em produção |
 
 ## Impacto no negócio
 
@@ -75,4 +75,4 @@ Engenheiro de IA aplicada. Levo LLMs para processos operacionais reais: leitura 
 
 - Montar o golden set **antes** do primeiro prompt.
 - Usar saída estruturada desde a v1.
-- Validar a assinatura do webhook desde o primeiro commit (no ZipZop isso ficou para antes do go-live).
+- Validar a assinatura do webhook desde o primeiro commit (no FlowWhats isso só entrou perto do go-live).

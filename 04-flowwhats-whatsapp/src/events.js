@@ -1,4 +1,4 @@
-// ZipZop · W1: payload do webhook da Meta → eventos simples (um por mensagem ou status).
+// FlowWhats · W1: payload do webhook da Meta → eventos simples (um por mensagem ou status).
 // Classificação de intenção é por regra (palavra-chave e botão). Sem LLM nesta etapa.
 
 export const PALAVRAS_SAIR = ['SAIR', 'PARAR', 'STOP', 'CANCELAR', 'DESCADASTRAR'];

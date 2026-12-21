@@ -1,4 +1,4 @@
-# ZipZop: WhatsApp oficial (Meta Cloud API) com consentimento e freio de qualidade
+# FlowWhats: WhatsApp oficial (Meta Cloud API) com consentimento e freio de qualidade
 
 > **Papel:** arquitetura e implementação
 > **Stack:** n8n · WhatsApp Business Platform (Meta Cloud API, webhooks) · Postgres · JavaScript

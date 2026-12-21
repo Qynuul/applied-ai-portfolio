@@ -1,4 +1,4 @@
--- ZipZop · esquema Postgres (reconstruído a partir das queries dos workflows; sanitizado)
+-- FlowWhats · esquema Postgres (reconstruído a partir das queries dos workflows; sanitizado)
 
 CREATE TABLE IF NOT EXISTS contatos (
   telefone        text PRIMARY KEY,           -- E.164 sem "+", ex.: 5571999999999

@@ -1,4 +1,4 @@
-// ZipZop · regras de envio (W4) e guardião de qualidade (W5). Funções puras.
+// FlowWhats · regras de envio (W4) e guardião de qualidade (W5). Funções puras.
 import crypto from 'node:crypto';
 
 // ---------------------------------------------------------------- W4

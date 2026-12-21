@@ -34,8 +34,8 @@ jobs:
         working-directory: 03-flowsolar-planta-fv
         run: node --test tests/*.test.js
 
-      - name: ZipZop · regras de envio e guardião
-        working-directory: 04-zipzop-whatsapp
+      - name: FlowWhats · regras de envio e guardião
+        working-directory: 04-flowwhats-whatsapp
         run: node --test tests/*.test.js
 
   python:
