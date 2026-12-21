@@ -22,7 +22,7 @@ Todo projeto de micro ou minigeração solar precisa de uma **planta unifilar ou
 
 **Impacto no negócio** (estimativas internas; não verificáveis externamente):
 
-- ~**16 h/mês** a menos em processos manuais (os engenheiros gastavam ~80% do tempo em plantas); a diretoria realocou essas horas para outras atividades.
+- ~**16 h/mês** a menos em processos manuais; a diretoria realocou essas horas para outras atividades.
 - Erros de dimensionamento, de leitura de datasheet e de dados incompletos no memorial que passavam para a engenharia: **eliminados**.
 - 38 projetos acima de 70 kWp aprovados na versão final em ~1 semana no ar (~100 clientes contando testes e versões anteriores). Todos os engenheiros usam.
 
