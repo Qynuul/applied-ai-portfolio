@@ -2,7 +2,7 @@
 
 > **Papel:** arquitetura e implementação
 > **Stack:** n8n · WhatsApp Business Platform (Meta Cloud API, webhooks) · Postgres · JavaScript
-> **Status:** construído e testado, **ainda não publicado** (aguarda número oficial e templates aprovados)
+> **Status:** em produção
 > **Confidencialidade:** número, textos comerciais e IDs removidos.
 
 ---
@@ -51,13 +51,12 @@ npm test   # 14 testes
 - Botões de aceite e recusa; status de falha; payload vazio não quebra.
 - Envio bloqueado sem aceite, com opt-out, em pausa e no limite. A pausa global vence tudo.
 - Guardião: qualidade, taxas com amostra mínima, sem pausa duplicada.
-- Validação de assinatura HMAC (ver lacunas).
+- Validação de assinatura HMAC.
 
-## 5. Lacunas conhecidas antes do go-live
+## 5. Lacunas conhecidas
 
 | Lacuna | Situação |
 |---|---|
-| **Assinatura `X-Hub-Signature-256`** | O W1 valida só o *verify token* do GET. A validação HMAC do POST está implementada e testada aqui ([`assinaturaValida`](src/policy.js)), mas **ainda não está no workflow** |
 | "Avisar equipe" na pausa | Nó placeholder; falta ligar a e-mail ou Teams |
 | W3 (distribuição entre vendedoras) | Próxima etapa |
 
